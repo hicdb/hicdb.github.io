@@ -1,11 +1,11 @@
 {
-  "max_raw_score": 25617213.258905087,
+  "max_raw_score": 25617677.987433773,
   "buzz_scale_min": 0,
   "buzz_scale_max": 100,
   "weight_read": 0.4,
   "weight_reply": 0.6,
   "half_life_days": 7,
-  "denom_multiplier": 1.04,
+  "denom_multiplier": 1.0,
   "target_ceiling": 95,
   "auto_scale": true,
   "guba_max_pages": 30
