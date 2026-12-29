@@ -7,21 +7,8 @@
     "scale_max": 100,
     "target_ceiling": 95
   },
-  "updated": "2026-12-28T18:16:15",
+  "updated": "2026-12-29T02:44:15",
   "records": [
-    {
-      "date": "2025-12-28",
-      "buzz_index": null,
-      "close": null,
-      "log_close": null,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": null,
-      "amount": null,
-      "is_trading": false,
-      "slope_full": null
-    },
     {
       "date": "2025-12-29",
       "buzz_index": null,
@@ -1593,7 +1580,7 @@
     },
     {
       "date": "2026-04-23",
-      "buzz_index": 78.6,
+      "buzz_index": 78.5,
       "close": 16.75,
       "log_close": 2.8184,
       "open": 16.08,
@@ -4531,7 +4518,7 @@
     },
     {
       "date": "2026-11-24",
-      "buzz_index": 94.7,
+      "buzz_index": 94.8,
       "close": 20.92,
       "log_close": 3.0407,
       "open": 20.55,
@@ -4559,7 +4546,7 @@
     },
     {
       "date": "2026-11-26",
-      "buzz_index": 95.4,
+      "buzz_index": 95.5,
       "close": 21.3,
       "log_close": 3.0587,
       "open": 20.88,
@@ -4573,7 +4560,7 @@
     },
     {
       "date": "2026-11-27",
-      "buzz_index": 94.9,
+      "buzz_index": 95.0,
       "close": 21.02,
       "log_close": 3.0455,
       "open": 21.3,
@@ -4613,7 +4600,7 @@
     },
     {
       "date": "2026-11-30",
-      "buzz_index": 93.2,
+      "buzz_index": 93.3,
       "close": 20.89,
       "log_close": 3.0393,
       "open": 20.78,
@@ -4641,7 +4628,7 @@
     },
     {
       "date": "2026-12-02",
-      "buzz_index": 92.1,
+      "buzz_index": 92.2,
       "close": 20.96,
       "log_close": 3.0426,
       "open": 20.96,
@@ -4669,7 +4656,7 @@
     },
     {
       "date": "2026-12-04",
-      "buzz_index": 91.0,
+      "buzz_index": 91.1,
       "close": 21.28,
       "log_close": 3.0578,
       "open": 21.05,
@@ -4709,7 +4696,7 @@
     },
     {
       "date": "2026-12-07",
-      "buzz_index": 89.7,
+      "buzz_index": 89.8,
       "close": 21.47,
       "log_close": 3.0667,
       "open": 21.35,
@@ -4751,7 +4738,7 @@
     },
     {
       "date": "2026-12-10",
-      "buzz_index": 88.5,
+      "buzz_index": 88.6,
       "close": 21.17,
       "log_close": 3.0526,
       "open": 20.95,
@@ -4765,7 +4752,7 @@
     },
     {
       "date": "2026-12-11",
-      "buzz_index": 88.4,
+      "buzz_index": 88.5,
       "close": 21.0,
       "log_close": 3.0445,
       "open": 21.3,
@@ -4779,7 +4766,7 @@
     },
     {
       "date": "2026-12-12",
-      "buzz_index": 88.2,
+      "buzz_index": 88.3,
       "close": null,
       "log_close": null,
       "open": null,
@@ -4819,7 +4806,7 @@
     },
     {
       "date": "2026-12-15",
-      "buzz_index": 86.6,
+      "buzz_index": 86.7,
       "close": 20.79,
       "log_close": 3.0345,
       "open": 20.88,
@@ -4833,7 +4820,7 @@
     },
     {
       "date": "2026-12-16",
-      "buzz_index": 86.0,
+      "buzz_index": 86.1,
       "close": 20.76,
       "log_close": 3.033,
       "open": 20.75,
@@ -4847,7 +4834,7 @@
     },
     {
       "date": "2026-12-17",
-      "buzz_index": 85.7,
+      "buzz_index": 85.8,
       "close": 20.72,
       "log_close": 3.0311,
       "open": 20.71,
@@ -4861,7 +4848,7 @@
     },
     {
       "date": "2026-12-18",
-      "buzz_index": 85.3,
+      "buzz_index": 85.4,
       "close": 20.79,
       "log_close": 3.0345,
       "open": 20.64,
@@ -4875,7 +4862,7 @@
     },
     {
       "date": "2026-12-19",
-      "buzz_index": 84.9,
+      "buzz_index": 85.0,
       "close": null,
       "log_close": null,
       "open": null,
@@ -4888,7 +4875,7 @@
     },
     {
       "date": "2026-12-20",
-      "buzz_index": 84.3,
+      "buzz_index": 84.5,
       "close": null,
       "log_close": null,
       "open": null,
@@ -4901,7 +4888,7 @@
     },
     {
       "date": "2026-12-21",
-      "buzz_index": 83.9,
+      "buzz_index": 84.0,
       "close": 20.55,
       "log_close": 3.0229,
       "open": 20.72,
@@ -4915,7 +4902,7 @@
     },
     {
       "date": "2026-12-22",
-      "buzz_index": 83.4,
+      "buzz_index": 83.5,
       "close": 20.83,
       "log_close": 3.0364,
       "open": 20.55,
@@ -4929,7 +4916,7 @@
     },
     {
       "date": "2026-12-23",
-      "buzz_index": 83.6,
+      "buzz_index": 83.8,
       "close": 21.26,
       "log_close": 3.0568,
       "open": 20.79,
@@ -4943,7 +4930,7 @@
     },
     {
       "date": "2026-12-24",
-      "buzz_index": 83.1,
+      "buzz_index": 83.3,
       "close": 21.13,
       "log_close": 3.0507,
       "open": 21.19,
@@ -4957,7 +4944,7 @@
     },
     {
       "date": "2026-12-25",
-      "buzz_index": 82.9,
+      "buzz_index": 83.2,
       "close": 21.2,
       "log_close": 3.054,
       "open": 21.16,
@@ -4971,7 +4958,7 @@
     },
     {
       "date": "2026-12-26",
-      "buzz_index": 82.4,
+      "buzz_index": 82.8,
       "close": null,
       "log_close": null,
       "open": null,
@@ -4984,7 +4971,7 @@
     },
     {
       "date": "2026-12-27",
-      "buzz_index": 81.8,
+      "buzz_index": 82.2,
       "close": null,
       "log_close": null,
       "open": null,
@@ -4997,7 +4984,7 @@
     },
     {
       "date": "2026-12-28",
-      "buzz_index": 81.2,
+      "buzz_index": 81.6,
       "close": 21.4,
       "log_close": 3.0634,
       "open": 21.23,
@@ -5008,7 +4995,20 @@
       "is_trading": true,
       "slope": 0.2,
       "slope_full": 0.2
+    },
+    {
+      "date": "2026-12-29",
+      "buzz_index": 81.0,
+      "close": null,
+      "log_close": null,
+      "open": null,
+      "high": null,
+      "low": null,
+      "volume": null,
+      "amount": null,
+      "is_trading": false,
+      "slope_full": 0.2
     }
   ],
-  "posts_count": 55093
+  "posts_count": 55223
 }
