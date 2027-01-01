@@ -7,7 +7,7 @@
     "scale_max": 100,
     "target_ceiling": 95
   },
-  "updated": "2027-01-01T01:04:31",
+  "updated": "2027-01-01T16:10:44",
   "records": [
     {
       "date": "2026-01-01",
@@ -5010,5 +5010,5 @@
       "slope_full": -0.32
     }
   ],
-  "posts_count": 56517
+  "posts_count": 56720
 }
